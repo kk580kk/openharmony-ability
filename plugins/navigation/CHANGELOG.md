@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+
+## [1.0.0-beta.9] - 2026-12-13
+
+- fix(ability,window): unify SSD and CSD client-rect geometry across window hosts (#148)
+
 ## [1.0.0-beta.7] - 2026-12-02
 
 - Introduce the `ohos.navigation` async plugin (`NavigationPlugin`) for native HarmonyOS mobile top navigation bars (back button, title, trailing action items) and bottom tab bars (PNG pixel-map icons, badges, active state).
